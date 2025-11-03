@@ -1,0 +1,49 @@
+//Register user
+# POST http://localhost:5003/auth/register
+# Content-Type: application/json
+
+# {
+#   "username": "Adebayo",
+#   "email": "ade@gmail.com",
+#   "password":"123456"
+# }
+
+// Login user
+# POST http://localhost:5003/auth/login
+# Content-Type: application/json
+
+# {
+#   "email": "ade@gmail.com",
+#   "password":"123456"
+# }
+
+//Add contacts
+# POST http://localhost:5003/contacts
+# Content-Type: application/json
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYyMjAwNTQ4LCJleHAiOjE3NjIyODY5NDh9.OarWEeYEd4k7XdUjjX1iFVkmBeGWZ1-7E7KXothVvQk
+
+# {
+#   "firstname": "Abdus-Salaam",
+#   "lastname": "Abdul-Waarith",
+#   "email": "test1@gmail.com",
+#   "phonenumber": "123456780"
+# }
+
+GET http://localhost:5003/contacts
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYyMjAwNTQ4LCJleHAiOjE3NjIyODY5NDh9.OarWEeYEd4k7XdUjjX1iFVkmBeGWZ1-7E7KXothVvQk
+
+# DELETE http://localhost:5003/contacts/2
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYyMjAwNTQ4LCJleHAiOjE3NjIyODY5NDh9.OarWEeYEd4k7XdUjjX1iFVkmBeGWZ1-7E7KXothVvQk
+
+# PUT http://localhost:5003/contacts/1
+# Content-Type: application/json
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYyMjAwNTQ4LCJleHAiOjE3NjIyODY5NDh9.OarWEeYEd4k7XdUjjX1iFVkmBeGWZ1-7E7KXothVvQk
+
+# {
+#     "firstname": "Abdus-Salaam",
+#     "lastname": "Abdul-Quddus",
+#     "email": "test3@gmail.com",
+#     "phonenumber": "123456789"
+# }
+
